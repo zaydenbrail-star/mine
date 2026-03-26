@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+  
+  /* NAVIGATION */
+  nav {
+    height: 80px;
+    background-color: #222; /* Dark grey header for contrast */
+    color: #f0f0f0; /* Light text */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10rem; 
+    font-size: 2rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  body {
+    background-color: #b0b0b0; /* Plain medium-grey background */
+    color: #222;
+    min-height: 100vh;
+  }
+  
+  /* LOGO */
+  .logo-container {
+    padding-left: 1px; 
+    padding-right: 60px;
+  }
+  
+  .logo {
+    width: 50px; 
+    height: 50px; 
+  }
+  
+  /* NAV LINKS */
+  .nav-items {
+    padding-right: 3rem;
+  }
+  
+  .nav-items a {
+    text-decoration: none;
+    color: #ff4b5c; /* Bright coral-red */
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 1.5rem;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-items a:hover {
+    color: #fff;
+  }
+  
+  /* HERO SECTION */
+  .hero-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 90vh;
+    padding: 1rem 10rem;
+  }
+  
+  .column-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: #111;
+  }
+  
+  .column-left h1 {
+    margin-bottom: 1rem;
+    font-size: 4rem;
+    color: #31326f; /* Deep indigo-blue */
+  }
+  
+  .column-left p {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: #2f2f2f;
+  }
+  
+  /* BUTTON */
+  button {
+    padding: 1rem 3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5rem;
+    border: none;
+    color: #fff;
+    background: #ff4b5c; /* Matches navigation accent */
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+  
+  button:hover {
+    background: #fff;
+    color: #ff4b5c;
+  }
+  
+  /* RIGHT COLUMN IMAGE */
+  .column-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .hero-image {
+    width: 90%;
+    height: auto;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .hero-container {
+      grid-template-columns: 1fr;
+      padding: 2rem;
+      text-align: center;
+    }
+  
+    nav {
+      padding: 0 2rem;
+      font-size: 1.5rem;
+    }
+  
+    .nav-items a {
+      font-size: 18px;
+    }
+  
+    button {
+      font-size: 1.2rem;
+    }
+  }
+  
